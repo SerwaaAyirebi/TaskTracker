@@ -23,7 +23,7 @@ public class TaskManager {
         Task task = new Task(nextId++, title, description, "todo", createdAt);
         tasks.add(task);
         saveTasksToFile();
-        return task;
+        return task; 
     } 
 
     // List all tasks
@@ -87,5 +87,5 @@ public class TaskManager {
             tasks.remove(task);
             return true;
     }
-    
+
 }
